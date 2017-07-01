@@ -21,3 +21,10 @@ Problems with the dataset:
 * * Sometimes the place can be found in the title or the title differs from the title that is given in the description. 
 * * The order in which the name of a person is displaced can be _Prename Surname_ or _Surname, Prename_
 * Dates are not well formatted, e.g.: _displayDate_ is _um 1904_ or _else_
+
+Suggestions to improve the dataset: 
+* Change the links to local paths inside the XML-file to accessible links. This could be done by uploading all images to Wikimedia and change the links in the XML-file so they point to the images on Wikimedia. 
+* Check if the title and the title in the description are correct.
+* Remove information about the place from the title, if it is not part of the title itself.
+* Find a uniform format for writing a persons name, e.g. Surname, Prename
+* Find a uniform format for writing dates
