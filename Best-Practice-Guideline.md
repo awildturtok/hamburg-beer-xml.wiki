@@ -16,7 +16,7 @@ In order to describe the data they use a lot of metadata in the LIDO schema. To 
  
 Problems with the dataset: 
 * The links to images in the data point to local paths that are not accessible online. One example from the dataset: M:\bilder_museumplus\MHG\Gemälde&Malerei\Malerei\1972/1972,46.jpg
-* There is a workaround where we can search for the images on _Wikimedia_ by using the title and the publisher. For this we have a crawler that finds the images. Doing this we are able to collect 74 from the original 129 images. 
+* * There is a workaround where we can search for the images on _Wikimedia_ by using the title and the publisher. For this we have a crawler that finds the images. Doing this we are able to collect 74 from the original 129 images. 
 * The data has some inconsistencies:
 * * Sometimes the place can be found in the title or the title differs from the title that is given in the description. 
 * * The order in which the name of a person is displaced can be _Prename Surname_ or _Surname, Prename_
