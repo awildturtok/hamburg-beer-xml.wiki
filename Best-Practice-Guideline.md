@@ -20,8 +20,8 @@ In order to describe the data they use a lot of metadata in the LIDO schema. To 
 * Dates are not well formatted, e.g.: _displayDate_ is _um 1904_ or _else_
 
 ### The data has some inconsistencies:
-    * Sometimes the place can be found in the title or the title differs from the title that is given in the description. 
-    * The order in which the name of a person is displaced can be _Prename Surname_ or _Surname, Prename_
+* Sometimes the place can be found in the title or the title differs from the title that is given in the description. 
+* The order in which the name of a person is displaced can be _Prename Surname_ or _Surname, Prename_
 
 ## Suggestions to improve the dataset: 
 * Change the links to local paths inside the XML-file to accessible links. This could be done by uploading all images to _Wikimedia_ and change the links in the XML-file so they point to the images on _Wikimedia_. 
