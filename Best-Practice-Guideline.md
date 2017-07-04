@@ -14,7 +14,7 @@ In order to describe the data they use a lot of metadata in the LIDO schema. To 
 * Information about the Copyright and the Copyright holder.
 * Links to the digital pictures of the objects
  
-Problems with the dataset: 
+## Problems with the dataset: 
 * The links to images in the data point to local paths that are not accessible online. One example from the dataset: M:\bilder_museumplus\MHG\Gemälde&Malerei\Malerei\1972/1972,46.jpg
 * * There is a workaround where we can search for the images on _Wikimedia_ by using the title and the publisher. For this we have a crawler that finds the images. Doing this we are able to collect 74 from the original 129 images. 
 * The data has some inconsistencies:
@@ -22,7 +22,7 @@ Problems with the dataset:
 * * The order in which the name of a person is displaced can be _Prename Surname_ or _Surname, Prename_
 * Dates are not well formatted, e.g.: _displayDate_ is _um 1904_ or _else_
 
-Suggestions to improve the dataset: 
+## Suggestions to improve the dataset: 
 * Change the links to local paths inside the XML-file to accessible links. This could be done by uploading all images to _Wikimedia_ and change the links in the XML-file so they point to the images on _Wikimedia_. 
 * Check if the title and the title in the description are correct.
 * Remove information about the place from the title, if it is not part of the title itself.
