@@ -4,6 +4,8 @@ With the dataset "Kein Bier ohne Alster. Hamburg – Brauhaus der Hanse" from th
 
 For our application we used following architecture: 
 
+[[https://github.com/awildturtok/hamburg-beer-xml/blob/master/.wiki_resources/architecture.png|alt=architecture]]
+
 
 We got the data in the LIDO format. For our purposes we only needed a few of the attributes described in the XML File. Therefore we decided to transform it via [our own XSLT transformation](https://github.com/awildturtok/hamburg-beer-xml/blob/master/xml/beer.xsl) into our XML format. We kept attributes like title, date, location and description. 
 
