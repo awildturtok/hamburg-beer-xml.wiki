@@ -6,4 +6,4 @@ We use the dataset ["Kein Bier ohne Alster. Hamburg – Brauhaus der Hanse"](htt
 
 We build a web application with an interactive timeline where the user can see the history of beers in Hamburg.
 
-The documentation and the Best Practice Guideline can be found in this Wiki.
+The [documentation](https://github.com/awildturtok/hamburg-beer-xml/wiki/Documentation) and the [Best Practice Guideline](https://github.com/awildturtok/hamburg-beer-xml/wiki/Best-Practice-Guideline) can be found in this Wiki.
