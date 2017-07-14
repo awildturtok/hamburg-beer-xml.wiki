@@ -14,10 +14,10 @@ After that we had to replace the links in the original LIDO file with our new li
 
 ## Transforming the dataset into our XML format
 
-We got the [data](https://offenedaten.de/dataset/9c647f6b-946b-4dfd-a3a1-33649e5e4b31/resource/89083aa6-e45d-4acc-8522-876628033c79/download/lido-exportmuseumfuerhamburgischegeschichte.xml) in the LIDO format. For our purposes we only needed a few of the attributes described in the XML File. Therefore we decided to transform it via [our own XSLT transformation](https://github.com/awildturtok/hamburg-beer-xml/blob/master/xml/beer.xsl) into our XML format. We kept attributes like title, date, location and description. 
+We got the [data](https://offenedaten.de/dataset/9c647f6b-946b-4dfd-a3a1-33649e5e4b31/resource/89083aa6-e45d-4acc-8522-876628033c79/download/lido-exportmuseumfuerhamburgischegeschichte.xml) in the LIDO format. For our purposes we only needed a few of the information described in the XML File. Therefore we decided to transform it via [our own XSLT transformation](https://github.com/awildturtok/hamburg-beer-xml/blob/master/xml/beer.xsl) into our XML format. We kept information like title, date, location and description and sort the records by the element `earliestDate` (as you can see in the snipped below in tag `<xs:sort>`). 
 
-Here is a snippet from our XSL file:
-
+Here is a snippet from our [XSL file](https://github.com/awildturtok/hamburg-beer-xml/blob/master/xml/beer.xsl):
+```xml
     <?xml version="1.0" encoding="UTF-8"?>
     <xs:stylesheet version="1.0"
     xmlns:xs="http://www.w3.org/1999/XSL/Transform"
@@ -42,10 +42,9 @@ Here is a snippet from our XSL file:
         <xs:template match="lido:descriptiveMetadata/lido:objectClassificationWrap/lido:objectWorkTypeWrap/lido:objectWorkType[@lido:type = 'Objektbezeichnung']">
             <type><xs:value-of select="normalize-space(lido:term)" /></type>
         </xs:template>
-
-
+```
 Here is a snippet from our [clean XML file](https://github.com/awildturtok/hamburg-beer-xml/blob/master/utils/clean.xml):
-    
+```xml    
     <artifacts xmlns:lido="http://www.lido-schema.org">
       <artifact>
         <type>Gefäß</type>
@@ -67,7 +66,7 @@ Here is a snippet from our [clean XML file](https://github.com/awildturtok/hambu
         </urls>
       </artifact>
     ...
-
+```
 We wrote a [XSD file](https://github.com/awildturtok/hamburg-beer-xml/blob/master/xml/beer.xsd) that can be used to check if the XML file that will be used for our XML database is in our XML format. 
 
 ## Backend and Frontend
