@@ -73,7 +73,7 @@ We wrote a [XSD file](https://github.com/awildturtok/hamburg-beer-xml/blob/maste
 
 We used BaseX for the server and the database. We stored our data in a database and made it accessible with a REST API. We hosted the server inside a docker container. 
 
-For our Frontend we used HTML/CSS/JS with Bootstrap. Our main page is a timeline that has the entries ordered by their date. By clicking on one of the entries in the timeline the user gets to the detail view of that entry. There he can see the title, all the images to the entries, the description and if availabe additional information. The additional information we gathered by using RDFa (including the Dublin Core) and SPARQL. We used [sparql-client](https://www.npmjs.com/package/sparql-client) for the SPARQL requests. We had some problems with the EUROPEANA SPARQL endpoint and the dataset (described in our [Best Practice Guideline](https://github.com/awildturtok/hamburg-beer-xml/wiki/Best-Practice-Guideline)).
+For our Frontend we used HTML/CSS/JS with Bootstrap. Our main page is a timeline that has the entries ordered by their date. By clicking on one of the entries in the timeline the user gets to the detail view of that entry. There he can see the title, all the images to the entries, the description and if availabe additional information. The additional information we gathered by using RDFa (including the Dublin Core) and SPARQL. We used [sparql-client](https://www.npmjs.com/package/sparql-client) for the SPARQL requests. We had some problems with the EUROPEANA SPARQL endpoint as it declined our requests using javascript. 
 
 Here is a screenshot of the timeline: 
 [[https://github.com/awildturtok/hamburg-beer-xml/blob/master/.wiki_resources/timeline.PNG|alt=timeline]]
